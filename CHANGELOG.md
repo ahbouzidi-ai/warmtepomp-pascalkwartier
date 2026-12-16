@@ -1,5 +1,10 @@
 # Wijzigingsgeschiedenis
 
+## 1.7 – 16 december 2026
+- Umami Cloud uitsluitend op het calculatorpad; paginaweergaven en vaste gebruiksgebeurtenissen, zonder rekenwaarden.
+- Privacyverklaring aangepast; eerste geldige berekening is een indicatie van gebruik, geen formulierinzending.
+
+
 ## 1.6 – 16 december 2026
 - Openbare documentatie over gebruik, privacy, rekenmethodiek en licentie.
 - Links naar broncode en documentatie op de website.
