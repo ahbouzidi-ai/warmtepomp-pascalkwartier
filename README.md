@@ -17,3 +17,6 @@ De berekeningen zijn indicatief, geen offerte, technisch ontwerp of subsidiegara
 
 ## Techniek
 Een statische website op GitHub Pages. index.html bevat de interface en rekenlogica; isde.js bevat de jaarlijkse subsidieparameters. Geen account, uploadfunctie of centrale database. Open index.html met isde.js in dezelfde map om de calculator lokaal te gebruiken.
+
+## Bezoekstatistieken
+Umami Cloud meet beperkt gebruik van de gepubliceerde calculator, zonder ingevulde rekenwaarden. Zie PRIVACY.md. De lokale calculator werkt zonder analytics.
