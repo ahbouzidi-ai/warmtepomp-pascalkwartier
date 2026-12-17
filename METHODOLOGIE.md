@@ -27,3 +27,7 @@ Optimistisch: warmteprijs +15%, stroomprijs −15%, investering −10%, rendemen
 - [Rotterdam bodemenergie](https://www.rotterdam.nl/bodemenergie)
 
 De huidige versie heeft geen volledige onafhankelijke financiële, technische of beveiligingsvalidatie ondergaan.
+
+
+## Bevestiging contracttarieven
+Vattenfall CW4 contractoverzicht van 17 december 2026 bevestigt inclusief btw: 2026 € 40,970600/GJ en € 487,28/jaar vast; 2027 € 56,499982/GJ en € 503,36/jaar vast (gebruiksonafhankelijk, meting en afleverset). Alleen tarieven overgenomen; het persoonlijke document is niet gepubliceerd. Afkoppelkosten staan niet in dit overzicht.
