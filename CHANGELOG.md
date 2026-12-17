@@ -1,3 +1,6 @@
+## 2.0 – 17 december 2026
+- Goedgekeurde disclaimer bovenaan, bij resultaten, uitklapbaar onderaan en verkort in print/PDF; afzonderlijk DISCLAIMER.md.
+
 # Wijzigingsgeschiedenis
 
 ## 1.9 – 17 december 2026
