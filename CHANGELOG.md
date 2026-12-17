@@ -1,5 +1,8 @@
 # Wijzigingsgeschiedenis
 
+## 1.9 – 17 december 2026
+- Vattenfall CW4 contractoverzicht van 17 december 2026 bevestigt inclusief btw: 2026 € 40,970600/GJ en € 487,28/jaar vast; 2027 € 56,499982/GJ en € 503,36/jaar vast (gebruiksonafhankelijk, meting en afleverset). Alleen tarieven overgenomen; het persoonlijke document is niet gepubliceerd. Afkoppelkosten staan niet in dit overzicht.
+
 ## 1.7 – 16 december 2026
 - Umami Cloud uitsluitend op het calculatorpad; paginaweergaven en vaste gebruiksgebeurtenissen, zonder rekenwaarden.
 - Privacyverklaring aangepast; eerste geldige berekening is een indicatie van gebruik, geen formulierinzending.
